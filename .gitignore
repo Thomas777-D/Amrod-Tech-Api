@@ -1,0 +1,7 @@
+# Build output 
+bin/ 
+obj/ 
+.vs/ 
+node_modules/ 
+TestResults/ 
+coverage/ 
